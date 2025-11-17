@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+  
+  <!-- Force UTF-8 for diacritics -->
+  <filter>
+    <filter-name>EncodingFilter</filter-name>
+    <filter-class>com.example.tema.EncodingFilter</filter-class>
+  </filter>
+  <filter-mapping>
+    <filter-name>EncodingFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+  </filter-mapping>
+
+  <servlet>
+    <servlet-name>SalutServlet</servlet-name>
+    <servlet-class>com.example.tema.SalutServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SalutServlet</servlet-name>
+    <url-pattern>/salut</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ParImparServlet</servlet-name>
+    <servlet-class>com.example.tema.ParImparServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ParImparServlet</servlet-name>
+    <url-pattern>/parimpar</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>InversServlet</servlet-name>
+    <servlet-class>com.example.tema.InversServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>InversServlet</servlet-name>
+    <url-pattern>/invers</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>MateServlet</servlet-name>
+    <servlet-class>com.example.tema.MateServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>MateServlet</servlet-name>
+    <url-pattern>/mate</url-pattern>
+  </servlet-mapping>
+
+</web-app>
